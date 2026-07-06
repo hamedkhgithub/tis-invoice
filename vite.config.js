@@ -4,6 +4,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  base: '/tis-invoice/',
   build: {
     // 🎯 تنظیم سقف اخطار حجم فایل به ۱۰۰۰ کیلوبایت (۱ مگابایت) برای حذف پیام هشدار
     chunkSizeWarningLimit: 1000
