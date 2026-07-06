@@ -78,7 +78,7 @@ export default function ImageZoomPopup({
      // `/pics/${cleanModel}.JPG`,
   `${import.meta.env.BASE_URL}pics/${idxStr}.png`,
      // `/pics/${idxStr}.jpeg`,
-  `${import.meta.env.BASE_URL}pics/${idxStr}.jpg`,
+  `${import.meta.env.BASE_URL}pics/${idxStr}.jpg`
      // `/pics/${idxStr}.PNG`,
      // `/pics/${idxStr}.JPEG`,
      // `/pics/${idxStr}.JPG`
