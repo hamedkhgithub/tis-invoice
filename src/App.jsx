@@ -73,7 +73,8 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    fetch('/products.xlsx')
+// استفاده از متغیر هوشمند ویت برای آدرس‌دهی خودکار
+fetch(`${import.meta.env.BASE_URL}products.xlsx`)
       .then(res => res.arrayBuffer())
       .then(buffer => {
         const workbook = XLSX.read(new Uint8Array(buffer), { type: 'array' });
