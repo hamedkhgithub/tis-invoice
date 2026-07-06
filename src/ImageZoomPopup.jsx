@@ -70,15 +70,15 @@ export default function ImageZoomPopup({
     const idxStr = excelIndex.toString().trim();
 
     const potentialPaths = [
-      `/pics/${cleanModel}.png`,
+     `${import.meta.env.BASE_URL}pics/${cleanModel}.png`,
       //`/pics/${cleanModel}.jpeg`,
-      `/pics/${cleanModel}.jpg`,
+  `${import.meta.env.env.BASE_URL}pics/${cleanModel}.jpg`,
      // `/pics/${cleanModel}.PNG`,
      // `/pics/${cleanModel}.JPEG`,
      // `/pics/${cleanModel}.JPG`,
-      `/pics/${idxStr}.png`,
+  `${import.meta.env.BASE_URL}pics/${idxStr}.png`,
      // `/pics/${idxStr}.jpeg`,
-      `/pics/${idxStr}.jpg`,
+  `${import.meta.env.BASE_URL}pics/${idxStr}.jpg`,
      // `/pics/${idxStr}.PNG`,
      // `/pics/${idxStr}.JPEG`,
      // `/pics/${idxStr}.JPG`
