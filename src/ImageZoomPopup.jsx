@@ -72,7 +72,7 @@ export default function ImageZoomPopup({
     const potentialPaths = [
      `${import.meta.env.BASE_URL}pics/${cleanModel}.png`,
       //`/pics/${cleanModel}.jpeg`,
-  `${import.meta.env.env.BASE_URL}pics/${cleanModel}.jpg`,
+  `${import.meta.env.BASE_URL}pics/${cleanModel}.jpg`,
      // `/pics/${cleanModel}.PNG`,
      // `/pics/${cleanModel}.JPEG`,
      // `/pics/${cleanModel}.JPG`,
